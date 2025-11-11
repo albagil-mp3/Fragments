@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Fragments</string>
+    <string name="fragmento_1">Fragmento 1</string>
+    <string name="fragmento_2">Fragmento 2</string>
+    <string name="ir_a_fragmento_1">Ir a Fragmento 1</string>
+    <string name="ir_a_fragmento_2">Ir a Fragmento 2</string>
+</resources>
